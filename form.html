@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="当クリニックへのご質問やご相談はこちらです。診療相談やご不明点などを承っておりますので、お気軽にお問い合わせください。">
+  <title>ながいこども歯科クリニックへのご相談とご質問</title>
+  <link rel="icon" href="favicon.png">
+  <!--fonts-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+  <!--css指定-->
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="form">
+  <header>
+      <div class="header_top">
+        <h1><a href="./index.html">ながいこども歯科クリニック</a></h1>
+      <div class="scedule_inner">
+        <table class="schedule">
+          <tr>
+            <td>診療時間</td>
+            <td>月</td>
+            <td>火</td>
+            <td>水</td>
+            <td>木</td>
+            <td>金</td>
+            <td>土</td>
+            <td>日</td>
+          </tr>
+          <tr>
+            <td>10:00～13:30</td>
+            <td>●</td>
+            <td>●</td>
+            <td>／</td>
+            <td>●</td>
+            <td>●</td>
+            <td>▲</td>
+            <td>▲</td>
+          </tr>
+          <tr>
+            <td>15:00～20:00</td>
+            <td>●</td>
+            <td>●</td>
+            <td>／</td>
+            <td>●</td>
+            <td>●</td>
+            <td>▲</td>
+            <td>／</td>
+          </tr>
+        </table>
+          <p><small>休診日：水曜・日曜(午後)・祝日</small></p>
+          <p><small>▲：9:00～13:30 / 14:00～18:00 </small></p>
+      </div><!--.scedule_inner-->
+          <ul class="content_list">
+            <li class="tel_box">
+              <a href="tel:03-5291-9518">tel：03-5291-9518</a>
+            </li> <!--.tel_box-->
+            <li class="web_form">
+              <a href="#x">24時間web予約</a>
+            </li>
+            <li class="sns">
+              <a href="#x"><img src="./images/instagram_icon.png" width="30" height="30" alt=""><span>公式instagram</span></a>
+            </li>
+          </ul>
+      </div>
+        <nav class="global">
+          <ul>
+            <li><a href="./index.html"><span class="inner">ホーム</span></a></li>
+            <li><a href="./clinic.html"><span class="inner">当院について</span></a></li>
+            <li><a href="#x"><span class="inner">初診の方へ</span></a></li>
+            <li><a href="#x"><span class="inner">院長・スタッフ紹介</span></a></li>
+            <li><a href="#x"><span class="inner">診療案内</span></a></li>
+            <li><a href="#x"><span class="inner">アクセス</span></a></li>
+            <li><a href="./form.html"><span class="inner">お問い合わせ</span></a></li>
+          </ul>
+        </nav>
+  </header>
+  <main>
+    <div class="visual_img">
+      <p>
+        <span>お問い合わせ</span>
+      </p>
+    </div><!--.visual_img-->
+    <div class="container">
+      <section class="container_one">
+        <h2>お電話での問い合わせ・ご相談</h2>
+        <p><a href="tel:03-5291-9518">tel：03-5291-9518</a></p>
+        <p>お急ぎのご用件やご相談はお電話がスムーズです！</p>
+        <p>診療時間内にお電話をお願いします。</p>
+      </section><!--.container_one-->
+      <section class="container_two">
+        <h2><a href="#x"></a>よくあるご質問・ご相談</h2>
+        <p>ご予約・診療内容・来院について・お客様からよくいただく、ご質問やお問い合わせをまとめて掲載しています。</p>
+        <p>ご来院前に分からない点やご不安な点などございましたら、ご参考までにご確認ください！</p>
+        <p><a href="#x">質問を詳しくみる</a></p>  
+      </section><!--.container_two-->
+    </div><!--container-->
+
+  <section class="container_other">
+    <h2>その他お問い合わせ・ご相談</h2>
+    <p>電話やよくあるご質問で解決しない内容や相談につきましては</p>
+    <p>＼ 下記のフォームよりお気軽にお受けしています！ ／</p>
+    <p>※ご予約はこちらでは受け付けていませんのでご了承ください。</p>
+    <!-- 下からcontainer_otherに付随したform -->
+    <form action="sample.php" method="post">
+      <div class="form_group">
+        <p><label for="name">■ お名前<small>※必須</small></label></p>
+        <p><input type="text" name="user_name" placeholder="例：山田太郎" required id="name"></p>
+        <p><label for="furigana">■ フリガナ</label></p>
+        <p><input type="text" name="user_furigana" placeholder="例：ヤマダタロウ" id="furigana"></p>
+        <p><label for="mail_box">■ メールアドレス<small>※必須</small></label></p>
+        <p><input type="email" name="mail" placeholder="半角英数の組み合わせで入力" required id="mail_box"></p>
+        <p><label for="tell">■ 電話番号</label></p>
+        <p><input type="tell" name="phone_number" placeholder="例：○○○-○○○○-○○○ (半角数字で入力)" id="tell"></p>
+        <p><label for="age">■ 年齢</label></p>
+        <p class="input_age"><input type="number" name="user_age" placeholder="半角数字" id="age">歳</p>
+        <p><label for="consultation">■ 相談内容</label></p>
+        <ul>
+          <li>
+            <label>
+              <input type="checkbox" name="consultation" value="symptoms" checked>症状について
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" name="consultation" value="diagnosis">診療・治療について
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" name="consultation" value="prevention">予防・定期健診について
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" name="consultation" value="reservation">予約について
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" name="consultation" value="others">その他
+            </label>
+          </li>
+      </ul>
+      <label for="comment">■ お問い合わせ内容</label>
+      <p><textarea name="comment_inner" cols="80" rows="20" placeholder="ご相談・ご質問内容をご記入ください" id="comment"></textarea></p>
+      </div><!--.form_group-->
+      <label><input type="checkbox" name="privacy" required>プライバシーポリシーに同意する</label>
+      <p><input type="submit" value="入力内容の確認画面へ"></p>
+    </form>
+  </section><!--.container_other-->
+  <div class="access_inner">
+    <section class="access_info">
+      <h2>ながいこども歯科クリニック</h2>
+      <address>
+        <p>
+          〒160-0021 <br>
+          東京都新宿区歌舞伎町100-10-1
+        </p>
+        <p><span>tel：03-5291-9518</span></p>
+        </address>
+        <table class="schedule">
+          <tr>
+            <td>診療時間</td>
+            <td>月</td>
+            <td>火</td>
+            <td>水</td>
+            <td>木</td>
+            <td>金</td>
+            <td>土</td>
+            <td>日</td>
+          </tr>
+          <tr>
+            <td>10:00～13:30</td>
+            <td>●</td>
+            <td>●</td>
+            <td>/</td>
+            <td>●</td>
+            <td>●</td>
+            <td>▲</td>
+            <td>▲</td>
+          </tr>
+          <tr>
+            <td>15:00～20:00</td>
+            <td>●</td>
+            <td>●</td>
+            <td>/</td>
+            <td>●</td>
+            <td>●</td>
+            <td>▲</td>
+            <td>/</td>
+          </tr>
+        </table>
+        <p><small>休診日：水曜・日曜(午後)・祝日</small></p>
+        <p><small>▲：9:00～13:30 / 14:00～18:00 </small></p>
+        <p><small>※初診の方は15分前までにお越しください</small></p>
+      </section><!--.access_info-->
+      <div class="access_map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.216203670183!2d139.70423351004766!3d35.69629687246794!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cdeb91dcf3f%3A0xb6ac98faf88cd44!2z44Ki44K444Oj44K544OI44Ki44Kr44OH44Of44O8!5e0!3m2!1sja!2sjp!4v1779760202132!5m2!1sja!2sjp" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <p><a href="#x">詳しいアクセスを見る</a></p>
+      </div><!--access_map-->
+    </div><!--.access_inner-->
+  </main>
+
+    <!-- ここから下がフッター -->
+    <footer class="fotter_main">
+      <div class="footer_inner">
+        <h2><a href="./index.html">ながいこども歯科クリニック</a></h2>
+        <nav class="local">
+          <ul class="local_01">
+            <li><a href="./index.html">ホーム</a></li>
+            <li>
+              <a href="#x">当院について</a>
+              <ul class="local_contents">
+                <li><a href="#x">大切にしていること</a></li>
+                <li><a href="./clinic.html">医院概要</a></li>
+                <li><a href="#x">選ばれる特徴</a></li>
+                <li><a href="#x">院内ツアー</a></li>
+              </ul><!--.local_clinic-->
+            </li>
+            <li>
+              <a href="#x">初診の方へ</a>
+              <ul class="local_contents">
+                <li><a href="#x">初診の流れ</a></li>
+                <li><a href="#x">ご来院時の持ち物について</a></li>
+                <li><a href="#x">急患の方へ</a></li>
+              </ul><!--.local_contents-->
+            </li>
+          </ul><!--.local_01-->
+          <ul class="local_02">
+            <li>
+              <a href="#x">院長・スタッフ紹介</a>
+              <ul class="local_contents">
+                <li><a href="#x">院長紹介</a></li>
+                <li><a href="#x">歯科医師紹介</a></li>
+                <li><a href="#x">スタッフ紹介</a></li>
+                <li><a href="#x">採用情報</a></li>
+              </ul><!--.local_contents-->
+            </li>
+            <li>
+              <a href="#x">診療案内</a>
+              <ul class="local_contents">
+                <li><a href="#x">小児歯科</a></li>
+                <li><a href="#x">予防歯科</a></li>
+                <li><a href="#x">一般歯科</a></li>
+                <li><a href="#x">料金案内</a></li>
+              </ul><!--.local_contents-->
+            </li>
+          </ul><!--.local_02-->
+          <ul class="local_03">
+            <li><a href="#x">アクセス</a></li>
+            <li><a href="#x">お問い合わせ</a>
+              <ul class="local_contents">
+                <li><a href="#x">ご相談問い合わせ</a></li>
+                <li><a href="#x">よくあるご質問について</a></li>
+              </ul><!--.local_contents-->
+            </li>
+            <li><a href="#x">プライバシーポリシー</a></li>
+            <li><a href="#x">施設基準</a></li>
+          </ul><!--.local_03-->
+        </nav>
+      </div>
+      <p><small>copyright © ながいこども歯科クリニック</small></p>
+    </footer>
+</body><!--.form-->
+</html>
